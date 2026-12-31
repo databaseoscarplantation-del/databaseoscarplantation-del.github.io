@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.oscarplantation.wfa",
+        "sha256_cert_fingerprints": ["F2:74:86:D3:0B:0A:36:14:3E:ED:BE:E7:D3:CD:29:4E:97:B3:7A:55:DA:DF:23:87:A4:9E:12:2E:4E:8B:C0:0E"]
+      }
+    }]
